@@ -316,7 +316,7 @@ PHP 反序列化 session 存储时，若 `session.serialize_handler` 设置不�
 | `__callStatic()` | 静态调用不存在的方法 | RCE |
 | `__get()` | 访问不存在/不可访问属性 | 数据泄露 |
 | `__set()` | 写不存在/不可访问属性 | 覆盖属性 |
-| `__isset()` / `__unset()` | isset/unset 属性 | 逻辑绕过 |
+| `__isset()` / `__unset()` | isset/unset 不可访问/不存在属性 | 逻辑绕过 |
 | `__clone()` | clone 对象 | 复制干扰 |
 | `__debugInfo()` | var_dump 对象 | 信息泄露 |
 
